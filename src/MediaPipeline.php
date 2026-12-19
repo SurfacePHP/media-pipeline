@@ -30,7 +30,10 @@ final class MediaPipeline
 
     private static function validate(string $path): void
     {
-        if (!str_starts_with($path, '/') || str_contains($path, "\0")) {
+        $absolute = PHP_OS_FAMILY === 'Windows'
+            ? preg_match('~^[A-Za-z]:[\\\\/]~', $path)
+            : str_starts_with($path, '/');
+        if (!$absolute || str_contains($path, "\0")) {
             throw new InvalidArgumentException('Expected an absolute, app-private file path.');
         }
     }
