@@ -1,0 +1,21 @@
+{
+    "name": "surfacephp/media-pipeline",
+    "description": "Prepare app-private photos and videos for upload with SurfacePHP",
+    "license": "MIT",
+    "require": {"php": "^8.4", "surfacephp/surface": ">=0.5.0 <2.0"},
+    "autoload": {"psr-4": {"Surface\\MediaPipeline\\": "src/"}},
+    "extra": {
+        "surfacephp": {
+            "plugin": "media_pipeline",
+            "android": {
+                "class": "dev.surfacephp.plugins.media.MediaPipeline",
+                "sources": "android",
+                "maven": [
+                    "androidx.media3:media3-transformer:1.8.0",
+                    "androidx.media3:media3-effect:1.8.0"
+                ]
+            },
+            "ios": {"frameworks": ["ImageIO", "AVFoundation", "CoreGraphics", "CoreMedia"]}
+        }
+    }
+}
