@@ -1,11 +1,20 @@
-# SurfacePHP Media Pipeline
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP Media Pipeline" width="100%"></a>
+</p>
+
+<p align="center"><strong>Prepare app-private photos and videos for upload with SurfacePHP</strong></p>
+
+<p align="center">
+  <a href="https://packagist.org/packages/surfacephp/media-pipeline"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/media-pipeline?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center"><a href="LICENSE">MIT</a> · <a href="https://opencollective.com/surfacephp">Sponsor SurfacePHP</a></p>
 
 Resize photos and prepare videos for upload in custom Android and iOS builds.
 Surface Go does not include this plugin.
 
 ```sh
-composer config repositories.media-pipeline vcs https://github.com/SurfacePHP/media-pipeline.git
-composer require surfacephp/media-pipeline:dev-main
+composer require surfacephp/media-pipeline
 ```
 
 Use an absolute path to an app-private file. Copy external picker content into
